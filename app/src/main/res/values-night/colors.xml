@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#B3C5FF</color>
+    <color name="on_primary">#002A78</color>
+    <color name="primary_container">#1E3F9E</color>
+    <color name="on_primary_container">#DCE4FF</color>
+    <color name="secondary">#7FD8CA</color>
+    <color name="on_secondary">#003731</color>
+    <color name="secondary_container">#005047</color>
+    <color name="on_secondary_container">#C8F0EA</color>
+
+    <color name="page_bg">#0E1118</color>
+    <color name="card_bg">#191D27</color>
+    <color name="on_surface">#E3E6EE</color>
+    <color name="on_surface_variant">#A8AFBF</color>
+    <color name="outline">#424857</color>
+    <color name="divider">#272C38</color>
+
+    <color name="hero_start">#11246A</color>
+    <color name="hero_center">#1C48B0</color>
+    <color name="hero_end">#0B7B92</color>
+
+    <color name="tint_battery_bg">#1D3A26</color>
+    <color name="tint_battery">#8EDB9F</color>
+    <color name="tint_mode_bg">#2D2A5E</color>
+    <color name="tint_mode">#C5C0FF</color>
+    <color name="tint_activity_bg">#43300F</color>
+    <color name="tint_activity">#FFC680</color>
+    <color name="tint_sms_bg">#1E3170</color>
+    <color name="tint_sms">#B3C5FF</color>
+    <color name="tint_tg_bg">#123A4F</color>
+    <color name="tint_tg">#8DD3F5</color>
+    <color name="tint_settings_bg">#2A2F3B</color>
+    <color name="tint_settings">#C2C8D6</color>
+</resources>

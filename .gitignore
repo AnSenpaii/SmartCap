@@ -1,0 +1,17 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+.kotlin/
+*.apk
+*.aab
+*.keystore
+*.jks
+# Thư viện Arduino cài qua Library Manager (NimBLE-Arduino), không đưa lên repo
+/firmware/libraries/

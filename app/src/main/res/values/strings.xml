@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mũ hỗ trợ</string>
+    <string name="subtitle">Cảnh báo vật cản · SOS cho người thân</string>
+    <string name="label_battery">Pin mũ</string>
+    <string name="label_mode">Chế độ</string>
+    <string name="section_activity">Hoạt động gần đây</string>
+
+    <string name="btn_service_on">Bật kết nối</string>
+    <string name="btn_rescan">Tìm lại mũ</string>
+    <string name="btn_rescan_desc">Tìm lại mũ. Dùng khi đổi sang mũ khác hoặc không kết nối được.</string>
+
+    <string name="section_contacts">Số điện thoại người thân</string>
+    <string name="label_phone1">Người thân 1</string>
+    <string name="label_phone2">Người thân 2</string>
+    <string name="label_phone3">Người thân 3</string>
+    <string name="hint_phone">Ví dụ 0901234567</string>
+    <string name="btn_save">Lưu số điện thoại</string>
+
+    <string name="section_telegram">Telegram người thân</string>
+    <string name="telegram_hint">Khi có mạng, SOS tự gửi qua Telegram. SMS vẫn gửi song song để dự phòng.</string>
+    <string name="label_tg_token">Token bot (lấy từ @BotFather)</string>
+    <string name="btn_tg_find">Lưu và tìm người nhận</string>
+
+    <string name="section_recipients">Người nhận SOS</string>
+    <string name="contacts_sub">Gửi SMS · không cần mạng</string>
+    <string name="telegram_sub">Gửi tự động · kèm ghim bản đồ</string>
+    <string name="section_settings">Cài đặt</string>
+    <string name="battery_sub">Để hệ thống không tắt app khi tiết kiệm pin</string>
+    <string name="sos_caption">Bấm để gửi tin thật tới người thân.\nTrên mũ: giữ nút 2 giây.</string>
+
+    <string name="btn_test_sos">Gửi thử SOS</string>
+    <string name="btn_test_sos_desc">Gửi thử SOS. Sẽ gửi tin nhắn thật kèm vị trí tới người thân.</string>
+
+    <string name="btn_battery">Cho phép chạy nền</string>
+    <string name="btn_battery_desc">Cho phép ứng dụng chạy nền, để không bị hệ thống tắt khi tiết kiệm pin.</string>
+
+    <string name="disclaimer">Đây chỉ là thiết bị hỗ trợ, không thay thế gậy trắng. Mũ vẫn cảnh báo vật cản khi mất kết nối với điện thoại.</string>
+</resources>

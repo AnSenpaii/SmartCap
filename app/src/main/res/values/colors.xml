@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Bảng màu thương hiệu (chế độ sáng). Chế độ tối: values-night/colors.xml -->
+    <color name="primary">#2457D6</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="primary_container">#DCE4FF</color>
+    <color name="on_primary_container">#00164F</color>
+    <color name="secondary">#00897B</color>
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="secondary_container">#C8F0EA</color>
+    <color name="on_secondary_container">#00201C</color>
+
+    <color name="page_bg">#F3F5FB</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="on_surface">#171B26</color>
+    <color name="on_surface_variant">#5B6273</color>
+    <color name="outline">#C3C8D4</color>
+    <color name="divider">#E6E9F0</color>
+
+    <!-- Phần đầu (hero): nền gradient, chữ trắng ở cả hai chế độ -->
+    <color name="hero_start">#1B3A9E</color>
+    <color name="hero_center">#2A64E0</color>
+    <color name="hero_end">#14A6C2</color>
+    <color name="hero_on">#FFFFFF</color>
+    <color name="hero_on_variant">#D9E4FF</color>
+    <color name="hero_glass">#2EFFFFFF</color>
+    <color name="hero_stroke">#99FFFFFF</color>
+
+    <!-- Màu riêng cho từng thẻ (nền ô icon / màu icon) -->
+    <color name="tint_battery_bg">#DDF3E2</color>
+    <color name="tint_battery">#1E7A3A</color>
+    <color name="tint_mode_bg">#E4E3FF</color>
+    <color name="tint_mode">#4B3FC7</color>
+    <color name="tint_activity_bg">#FFEBD1</color>
+    <color name="tint_activity">#A35200</color>
+    <color name="tint_sms_bg">#DCE4FF</color>
+    <color name="tint_sms">#2457D6</color>
+    <color name="tint_tg_bg">#D6EEFA</color>
+    <color name="tint_tg">#1683B8</color>
+    <color name="tint_settings_bg">#E9EBF0</color>
+    <color name="tint_settings">#4A5163</color>
+
+    <color name="sos_red">#D32F2F</color>
+    <color name="sos_red_dark">#A31515</color>
+    <color name="on_sos_red">#FFFFFF</color>
+
+    <!-- Màu trạng thái kết nối (đủ tương phản cho icon trắng) -->
+    <color name="status_ok">#2E7D32</color>
+    <color name="status_busy">#1E5BB8</color>
+    <color name="status_warn">#E65100</color>
+    <color name="status_off">#5F6470</color>
+</resources>
